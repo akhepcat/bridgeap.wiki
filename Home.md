@@ -18,3 +18,18 @@ Welcome to the bridgeap wiki!
     $ ln -s /usr/local/src/bridgeap /etc/init.d/S99bridgeap
 
 
+***
+
+
+here's the basic steps, as from a console:  
+
+    $ sudo su -  
+    # cd /usr/local/src  
+    # git clone https://github.com/akhepcat/bridgeap.git  
+    # mkdir /etc/bridgeap  
+    # cp bridgeap/*conf* /etc/bridgeap  
+    # ln -s /usr/local/src/bridgeap/bridgeap /usr/local/sbin/  
+
+then edit /etc/bridgeap/bridgeap.conf for your SSID and passphrase, and start it up:  
+
+    $ sudo /usr/local/sbin/bridgeap start  
