@@ -14,8 +14,8 @@ Welcome to the bridgeap wiki!
 ### There are two options, depending on your use case
 1. On-Demand:  simply run the bridgeap script (with root privileges) to start the bridge  
     $ sudo bridge start
-2. At boot:  create a symlink in /etc/init.d to the bridgeap script, according to startup convention.  
-    $ ln -s /usr/local/src/bridgeap /etc/init.d/S99bridgeap
+2. At boot:  create a symlink in /etc/rc2.d to the bridgeap script, according to startup convention.  
+    $ ln -s /usr/local/src/bridgeap /etc/rc2.d/S99bridgeap
 
 
 ***
