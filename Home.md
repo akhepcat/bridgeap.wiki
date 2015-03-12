@@ -10,6 +10,11 @@ Welcome to the bridgeap wiki!
 4. create a symlink from the bridgeap script into /usr/local/sbin/  
 5. customize the /etc/bridgeap/bridgeap.conf file for your system
 
+## What kind of security does bridgeap use?
+### WPA-2
+BridgeAP defaults to wpa2, WPA-PSK+TKIP_CCMP for wifi security.
+The wpa_passphrase must be a minimum of 8 characters
+
 ## *** How do I use bridgeap?
 ### There are two options, depending on your use case
 1. On-Demand:  simply run the bridgeap script (with root privileges) to start the bridge  
@@ -33,6 +38,8 @@ here's the basic steps, as from a console:
     # mkdir /etc/bridgeap  
     # cp bridgeap/*conf* /etc/bridgeap  
     # ln -s /usr/local/src/bridgeap/bridgeap /usr/local/sbin/  
+    # ln -s /usr/local/src/bridgeap /etc/init.d  
+    # update-rc.d bridgeap defaults  
 
 then edit /etc/bridgeap/bridgeap.conf for your SSID and passphrase, and start it up:  
 
