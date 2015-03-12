@@ -16,7 +16,7 @@ Welcome to the bridgeap wiki!
 
      $ sudo bridgeap start  
 
-2. At boot:  create a symlink in /etc/init.d to the bridgeap script, and then run the rc reconfigure script:  
+2. At boot:  create a symlink in /etc/init.d to the bridgeap script, and then run the update-rc script:  
 
      $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
      $ sudo update-rc.d bridgeap defaults  
