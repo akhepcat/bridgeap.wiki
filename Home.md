@@ -14,12 +14,12 @@ Welcome to the bridgeap wiki!
 ### There are two options, depending on your use case
 1. On-Demand:  simply run the bridgeap script (with root privileges) to start the bridge  
 
-    $ sudo bridge start  
+     $ sudo bridgeap start  
 
 2. At boot:  create a symlink in /etc/init.d to the bridgeap script, and then run the rc reconfigure script:  
 
-    $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
-    $ sudo update-rc.d bridgeap defaults  
+     $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
+     $ sudo update-rc.d bridgeap defaults  
 
 
 ***
