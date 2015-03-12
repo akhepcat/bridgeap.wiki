@@ -13,7 +13,9 @@ Welcome to the bridgeap wiki!
 ## *** How do I use bridgeap?
 ### There are two options, depending on your use case
 1. On-Demand:  simply run the bridgeap script (with root privileges) to start the bridge  
-    $ sudo bridge start
+
+    $ sudo bridge start  
+
 2. At boot:  create a symlink in /etc/init.d to the bridgeap script, and then run the rc reconfigure script:  
 
     $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
