@@ -10,7 +10,7 @@ Welcome to the bridgeap wiki!
 4. create a symlink from the bridgeap script into /usr/local/sbin/  
 5. customize the /etc/bridgeap/bridgeap.conf file for your system
 
-## What kind of security does bridgeap use?
+## *** What kind of security does bridgeap use?
 ### WPA-2
 BridgeAP defaults to wpa2, WPA-PSK+TKIP_CCMP for wifi security.
 The wpa_passphrase must be a minimum of 8 characters
