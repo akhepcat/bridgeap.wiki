@@ -27,9 +27,10 @@ The wpa_passphrase must be a minimum of 8 characters
      $ sudo update-rc.d bridgeap defaults  
 
 ## *** Why doesn't hostapd find my wireless adapter?
-### Most distros provide an old version of hostapd:
-1. Download the newest version from the [hostapd website](http://w1.fi/hostapd/#download)
-2. Remove the hostapd package from your system
+### Do you have an edimax wireless?
+1. Download the newest driver version from the [realtek website](http://www.realtek.com.tw/downloads/downloadsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&DownTypeID=3&GetDown=false)
+2. extract the archive
+3. cd into RTL8188C_8192C_USB_linux_v3.4.4_4749.20121105/wpa_supplicant_hostapd/wpa_supplicant_hostapd-0.8/hostapd
 3. Compile hostapd for your system, and install it.
 4. ??? profit ???
 
