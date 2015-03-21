@@ -26,6 +26,12 @@ The wpa_passphrase must be a minimum of 8 characters
      $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
      $ sudo update-rc.d bridgeap defaults  
 
+## *** Why doesn't hostapd find my wireless adapter?
+### Most distros provide an old version of hostapd:
+1. Download the newest version from the [hostapd website](http://w1.fi/hostapd/#download)
+2. Remove the hostapd package from your system
+3. Compile hostapd for your system, and install it.
+4. ??? profit ???
 
 ***
 
