@@ -21,9 +21,9 @@ The wpa_passphrase must be a minimum of 8 characters
 
      $ sudo bridgeap start  
 
-2. At boot:  create a symlink in /etc/init.d to the bridgeap script, and then run the update-rc script:  
+2. At boot:  create a symlink in /etc/init.d/ to the bridgeap script, and then run the update-rc script:  
 
-     $ sudo ln -s /usr/local/src/bridgeap /etc/init.d  
+     $ sudo ln -s /usr/local/src/bridgeap /etc/init.d/  
      $ sudo update-rc.d bridgeap defaults  
 
 ## *** Why doesn't hostapd find my wireless adapter?
@@ -45,7 +45,7 @@ here's the basic steps, as from a console:
     # mkdir /etc/bridgeap  
     # cp bridgeap/*conf* /etc/bridgeap  
     # ln -s /usr/local/src/bridgeap/bridgeap /usr/local/sbin/  
-    # ln -s /usr/local/src/bridgeap /etc/init.d  
+    # ln -s /usr/local/src/bridgeap /etc/init.d/  
     # update-rc.d bridgeap defaults  
 
 then edit /etc/bridgeap/bridgeap.conf for your SSID and passphrase, and start it up:  
